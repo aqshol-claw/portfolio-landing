@@ -1,0 +1,28 @@
+import React from 'react';
+import Navbar from '../components/Navbar';
+import Footer from '../components/Footer';
+
+const About: React.FC = () => {
+  return (
+    <div className="min-h-screen bg-background">
+      <Navbar />
+      
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            <h1 className="text-4xl md:text-6xl font-bold text-primary mb-6">
+              About Me
+            </h1>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+              This page is coming soon. Check back later for more information about me and my work.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+};
+
+export default About;
